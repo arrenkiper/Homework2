@@ -126,7 +126,7 @@ namespace Homework2
             else
             {
                 Console.WriteLine(" ");
-                Console.Write("Введіть логін (пошту): ");
+                Console.Write("Введіть логін (чи email): ");
                 string regLogin = Console.ReadLine();
 
                 Console.Write("Введіть пароль: ");
